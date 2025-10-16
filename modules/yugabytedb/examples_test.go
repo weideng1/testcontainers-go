@@ -8,7 +8,7 @@ import (
 	"net"
 
 	_ "github.com/lib/pq"
-	"github.com/yugabyte/gocql"
+	gocql "github.com/apache/cassandra-gocql-driver/v2"
 
 	"github.com/testcontainers/testcontainers-go"
 	"github.com/testcontainers/testcontainers-go/modules/yugabytedb"
